@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.movieImage{
+  width: 100%;
+  height: 70%;        /* reserve space for image */
+  object-fit: contain; /* keep aspect ratio */
+  background: #000;   /* fallback background */
+}
+
+.movieCard h3{
+  margin: 0;
+  padding: 0.5rem;
+  font-size: 1rem;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.modalimage{
+  height: 200px;
+  width: 150px;
+  object-fit: contain;
+}
